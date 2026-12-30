@@ -26,7 +26,7 @@ python3 pagebridge_cli.py contract.pdf -o contract.docx
 
 ## Scope and limits
 
-This script reads the PDF text layer directly via PyMuPDF and writes clean paragraphs to `python-docx`. It does not run OCR on image-only scans, reconstruct multi-column slides, or embed vector charts. On mixed documents where some pages are scanned images, `--inspect` reports which pages have no text layer so you know before running a conversion.
+This script reads the PDF text layer directly via PyMuPDF and writes plain paragraphs (one per text block, with page breaks) to `python-docx`. It does not run OCR on image-only scans, reconstruct multi-column slides, or embed vector charts. On mixed documents where some pages are scanned images, `--inspect` reports which pages have no text layer so you know before running a conversion.
 
 If you need local OCR (Apple Vision on macOS, RapidOCR, or Tesseract), table and image reflow, `pdf2docx` layout mode, batch queuing, or an MCP server for Claude Desktop and Cursor, those live in the separate paid build ([PageBridge PDF-to-Word Pro](https://ylanspark40.gumroad.com/l/pagebridge-pdf2word-pro), $19 one-time).
 
